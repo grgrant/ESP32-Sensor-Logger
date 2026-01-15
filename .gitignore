@@ -1,0 +1,97 @@
+# Arduino/ESP32 .gitignore
+
+# Leave some Claude files behind
+GITHUB_SETUP.md
+HOW_TO_PUSH_TO_GITHUB.md
+push_to_github.*
+
+# Compiled files
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+
+# Build directories
+build/
+.build/
+_build/
+
+# IDE specific files
+.vscode/
+.vs/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+
+# Secrets and credentials
+*secrets*
+*password*
+*credentials*
+config_private.h
+.secrets.h
+secrets.h
+
+# Arduino IDE files
+*.ino.eep
+*.ino.elf
+*.ino.hex
+*.ino.with_bootloader.bin
+*.ino.bootloader.bin
+*.ino.partitions.bin
+
+# PlatformIO files
+.pio/
+.pioenvs/
+.piolibdeps/
+.clang_complete
+.gcc-flags.json
+
+# Python (if using any scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
+*.backup
+
+# Test files
+test_*/
+tests/output/
+
+# Documentation build artifacts
+docs/_build/
+site/
+
+# OS specific
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
